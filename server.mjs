@@ -49,7 +49,9 @@ const server = http.createServer(async (req, res) => {
     }
 
     // 2. Handle static file requests
-    let filePath = path.join(__dirname, req.url === '/' ? 'index.html' : req.url);
+    // Strip query strings (e.g. cache-busting ?v=) before resolving the file
+    const urlPath = req.url.split('?')[0];
+    let filePath = path.join(__dirname, urlPath === '/' ? 'index.html' : urlPath);
     
     // Security: prevent path traversal attacks (e.g. going up directories)
     filePath = path.normalize(filePath);
