@@ -204,49 +204,6 @@
             "githubUrl": "https://github.com/albertolicea00/linkXlink",
             "liveUrl": "https://linkxlink.vercel.app",
             "featured": true
-        },
-        {
-            "id": 1,
-            "title": "Servicios BettaHVAC",
-            "description": "Plataforma corporativa escalable para servicios de climatización, con generación de presupuestos y gestión de clientes.",
-            "image": "assets/img/apps/bettahvacservices.webp",
-            "tags": [
-                "Web",
-                "Svelte",
-                "Node.js",
-                "CSS"
-            ],
-            "githubUrl": "https://github.com/albertolicea00/bettahvac-landing",
-            "liveUrl": "https://www.bettahvacservices.com/",
-            "featured": false
-        },
-        {
-            "id": 2,
-            "title": "Las Locuras de Miguelín",
-            "description": "Landing page de entretenimiento altamente dinámica con diseño envolvente y animaciones fluidas.",
-            "image": "assets/img/apps/laslocurasdemiguelin.webp",
-            "tags": [
-                "Web",
-                "Astro",
-                "Tailwind CSS"
-            ],
-            "githubUrl": "https://github.com/albertolicea00/las-locuras-de-miguelin-landing",
-            "liveUrl": "https://las-locuras-de-miguelin-landing.vercel.app/",
-            "featured": false
-        },
-        {
-            "id": 3,
-            "title": "Landing Page Kristoff",
-            "description": "Landing page para plataforma de VOD centrada en la excelencia UI/UX y narrativa de marca.",
-            "image": "assets/img/apps/kristoff.webp",
-            "tags": [
-                "Web",
-                "Astro",
-                "Tailwind CSS"
-            ],
-            "githubUrl": "https://github.com/albertolicea00/kristoff-landing",
-            "liveUrl": "https://kristoff-landing.vercel.app/",
-            "featured": false
         }
     ],
     "experience": [
