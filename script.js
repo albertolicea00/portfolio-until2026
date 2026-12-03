@@ -1111,80 +1111,85 @@ function renderTechStack() {
     }
 }
 
+const PROJECTS_PAGE_SIZE = 3;
+
 function renderProjects() {
-    const recentProjectsContainer = document.getElementById('recent-projects-container');
-    const allProjectsContainer = document.getElementById('all-projects-container');
-
-    if (!recentProjectsContainer && !allProjectsContainer) return;
-
-    const containers = [
-        { el: recentProjectsContainer, filter: p => p.featured },
-        { el: allProjectsContainer, filter: () => true }
-    ];
+    const container = document.getElementById('recent-projects-container');
+    const viewMoreBtn = document.getElementById('view-more-projects-btn');
+    if (!container) return;
 
     const viewProjectLabel = getLocalizedText('home.common.view_project', 'View Project');
     const repoLabel = getLocalizedText('home.common.repository', 'Repository');
     const liveProjectA11y = getLocalizedText('home.accessibility.view_live_project', 'Open live project in a new tab');
     const repoA11y = getLocalizedText('home.accessibility.view_repository', 'Open repository in a new tab');
-    const technologiesLabel = getLocalizedText('home.accessibility.technologies_used', 'Technologies used');
     const comingSoonTitle = getLocalizedText('home.common.coming_soon_title', 'Coming Soon');
     const comingSoonText = getLocalizedText('home.common.coming_soon', 'Coming soon!');
 
-    containers.forEach(item => {
-        if (!item.el) return;
-        item.el.innerHTML = '';
-        const filteredProjects = siteData.projects.filter(item.filter);
+    container.innerHTML = '';
+    // Featured first, then the rest, keeping JSON order within each group
+    const projects = [
+        ...siteData.projects.filter(p => p.featured),
+        ...siteData.projects.filter(p => !p.featured)
+    ];
 
-        if (filteredProjects.length === 0) {
-            const comingSoon = document.createElement('div');
-            comingSoon.className = 'coming-soon-box glass-panel';
-            comingSoon.style.cssText = 'padding:4rem;width:100%;grid-column:1/-1;text-align:center';
-            comingSoon.innerHTML = `
-                ${getInlineIconMarkup('tools', 'coming-soon-icon')}
-                <h3 style="font-size:1.8rem;margin-bottom:1rem;">${comingSoonTitle}</h3>
-                <p style="opacity:0.8;font-size:1.1rem;">${comingSoonText}</p>
-            `;
-            item.el.appendChild(comingSoon);
-            return;
-        }
+    if (projects.length === 0) {
+        const comingSoon = document.createElement('div');
+        comingSoon.className = 'coming-soon-box glass-panel';
+        comingSoon.style.cssText = 'padding:4rem;width:100%;grid-column:1/-1;text-align:center';
+        comingSoon.innerHTML = `
+            ${getInlineIconMarkup('tools', 'coming-soon-icon')}
+            <h3 style="font-size:1.8rem;margin-bottom:1rem;">${comingSoonTitle}</h3>
+            <p style="opacity:0.8;font-size:1.1rem;">${comingSoonText}</p>
+        `;
+        container.appendChild(comingSoon);
+        if (viewMoreBtn) viewMoreBtn.hidden = true;
+        return;
+    }
 
-        filteredProjects.forEach(project => {
-            const card = document.createElement('article');
-            card.className = 'project-card';
-            const titleId = `project-title-${project.id}`;
-            const descId = `project-desc-${project.id}`;
-            const imageCaptionId = `project-image-caption-${project.id}`;
-            const tagsHtml = project.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
-            const projectTitle = project.title;
-            const projectDescription = project.description;
-            const techList = project.tags.join(', ');
-            const projectImageCaption = projectDescription || projectTitle;
-            const safeProjectImageCaption = escapeHtmlAttribute(projectImageCaption);
+    projects.forEach((project, index) => {
+        const card = document.createElement('article');
+        card.className = index < PROJECTS_PAGE_SIZE ? 'project-card' : 'project-card is-hidden';
+        const titleId = `project-title-${project.id}`;
+        const descId = `project-desc-${project.id}`;
+        const imageCaptionId = `project-image-caption-${project.id}`;
+        const projectTitle = project.title;
+        const projectDescription = project.description;
+        const projectImageCaption = projectDescription || projectTitle;
+        const safeProjectImageCaption = escapeHtmlAttribute(projectImageCaption);
 
-            card.innerHTML = `
-                <figure class="project-img-container" role="img" aria-labelledby="${titleId}" aria-describedby="${imageCaptionId}">
-                    <img src="${project.image}" alt="" aria-hidden="true" class="project-img" loading="lazy" decoding="async">
-                    <figcaption id="${imageCaptionId}" class="sr-only">${safeProjectImageCaption}</figcaption>
-                </figure>
-                <div class="project-content">
-                    <h3 class="project-title" id="${titleId}">${projectTitle}</h3>
-                    <div class="project-tags" aria-label="${technologiesLabel}: ${techList}">${tagsHtml}</div>
-                    <p class="project-desc" id="${descId}">${projectDescription}</p>
-                    <div class="project-links">
-                        <a href="${addUtmParams(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn--primary" aria-label="${liveProjectA11y}: ${projectTitle}" data-tooltip="${liveProjectA11y}: ${projectTitle}">
-                            ${getInlineIconMarkup('external')} ${viewProjectLabel}
-                        </a>
-                        <a href="${addUtmParams(project.githubUrl)}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn--secondary" aria-label="${repoA11y}: ${projectTitle}" data-tooltip="${repoA11y}: ${projectTitle}">
-                            ${getInlineIconMarkup('external')} ${repoLabel}
-                        </a>
-                    </div>
+        card.innerHTML = `
+            <figure class="project-img-container" role="img" aria-labelledby="${titleId}" aria-describedby="${imageCaptionId}">
+                <img src="${project.image}" alt="" aria-hidden="true" class="project-img" loading="lazy" decoding="async">
+                <figcaption id="${imageCaptionId}" class="sr-only">${safeProjectImageCaption}</figcaption>
+            </figure>
+            <div class="project-content">
+                <h3 class="project-title" id="${titleId}">${projectTitle}</h3>
+                <p class="project-desc" id="${descId}">${projectDescription}</p>
+                <div class="project-links">
+                    <a href="${addUtmParams(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn--primary" aria-label="${liveProjectA11y}: ${projectTitle}" data-tooltip="${liveProjectA11y}: ${projectTitle}">
+                        ${getInlineIconMarkup('external')} ${viewProjectLabel}
+                    </a>
+                    <a href="${addUtmParams(project.githubUrl)}" target="_blank" rel="noopener noreferrer" class="project-btn project-btn--secondary" aria-label="${repoA11y}: ${projectTitle}" data-tooltip="${repoA11y}: ${projectTitle}">
+                        ${getInlineIconMarkup('external')} ${repoLabel}
+                    </a>
                 </div>
-            `;
-            card.setAttribute('aria-labelledby', titleId);
-            card.setAttribute('aria-describedby', descId);
-            item.el.appendChild(card);
-        });
+            </div>
+        `;
+        card.setAttribute('aria-labelledby', titleId);
+        card.setAttribute('aria-describedby', descId);
+        container.appendChild(card);
     });
+
+    if (viewMoreBtn) {
+        viewMoreBtn.hidden = projects.length <= PROJECTS_PAGE_SIZE;
+        viewMoreBtn.onclick = () => {
+            const hiddenCards = container.querySelectorAll('.project-card.is-hidden');
+            Array.from(hiddenCards)
+                .slice(0, PROJECTS_PAGE_SIZE)
+                .forEach(card => card.classList.remove('is-hidden'));
+            viewMoreBtn.hidden = hiddenCards.length <= PROJECTS_PAGE_SIZE;
+        };
+    }
     initScrollAnimations();
 }
 
@@ -1261,7 +1266,7 @@ function syncAccessibilityUI() {
     );
     const scrollProjectsLabel = getLocalizedText('home.accessibility.scroll_to_projects', 'Scroll to projects section');
     const downloadCvLabel = getLocalizedText('home.accessibility.download_cv', 'Download CV in PDF format');
-    const allProjectsLabel = getLocalizedText('home.accessibility.all_projects', 'Browse all apps');
+    const moreProjectsLabel = getLocalizedText('home.accessibility.more_projects', 'Show more projects');
     const contactShortcutLabel = getLocalizedText('home.accessibility.contact_shortcut', 'Jump to contact section');
     const openNewTabLabel = getLocalizedText('home.accessibility.opens_new_tab', 'Opens in a new tab');
     const socialLabels = {
@@ -1307,10 +1312,10 @@ function syncAccessibilityUI() {
         downloadCvLink.setAttribute('data-tooltip', downloadCvLabel);
     }
 
-    const allProjectsLink = document.getElementById('view-all-projects-link');
-    if (allProjectsLink) {
-        allProjectsLink.setAttribute('aria-label', allProjectsLabel);
-        allProjectsLink.setAttribute('data-tooltip', allProjectsLabel);
+    const viewMoreProjectsBtn = document.getElementById('view-more-projects-btn');
+    if (viewMoreProjectsBtn) {
+        viewMoreProjectsBtn.setAttribute('aria-label', moreProjectsLabel);
+        viewMoreProjectsBtn.setAttribute('data-tooltip', moreProjectsLabel);
     }
 
     const heroContactLink = document.getElementById('hero-contact-link');
@@ -1331,7 +1336,7 @@ function syncAccessibilityUI() {
 
     document.querySelectorAll('.nav-links a').forEach(link => link.removeAttribute('data-tooltip'));
 
-    document.querySelectorAll('.outline-btn:not(#download-cv-link):not(#hero-contact-link):not(#view-all-projects-link)').forEach(link => {
+    document.querySelectorAll('.outline-btn:not(#download-cv-link):not(#hero-contact-link):not(#view-more-projects-btn)').forEach(link => {
         const text = link.textContent.replace(/\s+/g, ' ').trim();
         if (text) link.setAttribute('data-tooltip', text);
     });

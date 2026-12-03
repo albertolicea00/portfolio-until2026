@@ -140,9 +140,6 @@
             >
           </li>
           <li>
-            <a href="projects.html" data-i18n="home.nav.allwork">All Work</a>
-          </li>
-          <li>
             <a href="index.html#contact" data-i18n="home.nav.contact"
               >Contact</a
             >
@@ -334,16 +331,17 @@
             class="view-all-container"
             style="text-align: center; margin-top: 4rem"
           >
-            <a
-              href="projects.html"
+            <button
+              type="button"
               class="outline-btn"
-              id="view-all-projects-link"
+              id="view-more-projects-btn"
+              aria-controls="recent-projects-container"
               aria-describedby="site-a11y-help"
-              ><span data-i18n="home.projects_section.view_all"
-                >View All Apps</span
-              >
-              <span class="inline-icon" aria-hidden="true">→</span
-            ></a>
+              hidden
+            >
+              <span data-i18n="home.projects_section.view_more">View More</span>
+              <span class="inline-icon" aria-hidden="true">↓</span>
+            </button>
           </div>
         </div>
       </section>

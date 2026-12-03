@@ -4,7 +4,6 @@
             "home": "首页",
             "projects": "项目",
             "experience": "经验",
-            "allwork": "应用",
             "contact": "联系"
         },
         "hero": {
@@ -17,7 +16,7 @@
         "projects_section": {
             "title": "近期项目",
             "subtitle": "全新且令人兴奋的项目正在准备中，敬请期待！",
-            "view_all": "查看所有应用"
+            "view_more": "查看更多"
         },
         "experience_section": {
             "title": "经验",
@@ -90,7 +89,7 @@
             "language_to_spanish": "切换语言为西班牙语",
             "scroll_to_projects": "滚动到项目部分",
             "download_cv": "下载 PDF 简历",
-            "all_projects": "浏览所有应用",
+            "more_projects": "显示更多项目",
             "contact_shortcut": "跳转到联系部分",
             "open_github": "在新标签页打开 GitHub 主页",
             "open_linkedin": "在新标签页打开 LinkedIn 主页",
@@ -102,7 +101,6 @@
             "view_live_project": "在新标签页打开在线项目",
             "view_repository": "在新标签页打开源代码",
             "view_company_site": "在新标签页打开网站",
-            "technologies_used": "使用的技术",
             "skills_marquee": "核心语言与技术",
             "opens_new_tab": "将在新标签页中打开",
             "theme_enabled_dark": "已启用深色主题",

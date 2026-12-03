@@ -2,7 +2,17 @@
   functions = "functions/netlify"
 
 [build.environment]
-  SECRETS_SCAN_OMIT_KEYS = "TURNSTILE_SITE_ID"
+  SECRETS_SCAN_OMIT_KEYS = "TURNSTILE_SITE_ID" # pragma: allowlist secret
+
+[[redirects]]
+  from = "/projects"
+  to = "/#projects"
+  status = 301
+
+[[redirects]]
+  from = "/projects.html"
+  to = "/#projects"
+  status = 301
 
 [[redirects]]
   from = "/api/*"

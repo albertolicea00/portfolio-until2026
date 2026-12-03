@@ -4,7 +4,6 @@
             "home": "Главная",
             "projects": "Проекты",
             "experience": "Опыт",
-            "allwork": "Приложения",
             "contact": "Контакты"
         },
         "hero": {
@@ -17,7 +16,7 @@
         "projects_section": {
             "title": "Последние проекты",
             "subtitle": "Новые и интересные проекты готовятся. Оставайтесь с нами!",
-            "view_all": "Смотреть все приложения"
+            "view_more": "Показать ещё"
         },
         "experience_section": {
             "title": "Опыт",
@@ -90,7 +89,7 @@
             "language_to_spanish": "Переключить язык на испанский",
             "scroll_to_projects": "Перейти к разделу проектов",
             "download_cv": "Скачать резюме в PDF",
-            "all_projects": "Просмотреть все приложения",
+            "more_projects": "Показать больше проектов",
             "contact_shortcut": "Перейти к разделу контактов",
             "open_github": "Открыть профиль GitHub в новой вкладке",
             "open_linkedin": "Открыть профиль LinkedIn в новой вкладке",
@@ -102,7 +101,6 @@
             "view_live_project": "Открыть проект в новой вкладке",
             "view_repository": "Открыть исходный код в новой вкладке",
             "view_company_site": "Открыть сайт в новой вкладке",
-            "technologies_used": "Используемые технологии",
             "skills_marquee": "Основные языки и технологии",
             "opens_new_tab": "Открывается в новой вкладке",
             "theme_enabled_dark": "Тёмная тема включена",

@@ -4,7 +4,6 @@
             "home": "Me home",
             "projects": "Me projects",
             "experience": "Me experience",
-            "allwork": "Me apps",
             "contact": "Me contact"
         },
         "hero": {
@@ -17,7 +16,7 @@
         "projects_section": {
             "title": "Me projects",
             "subtitle": "Me make new things. You wait.",
-            "view_all": "Me see all apps"
+            "view_more": "Me see more"
         },
         "experience_section": {
             "title": "Me experience",
@@ -90,7 +89,7 @@
             "language_to_spanish": "Make Spanish",
             "scroll_to_projects": "Go projects",
             "download_cv": "Get CV PDF",
-            "all_projects": "See all apps",
+            "more_projects": "See more apps",
             "contact_shortcut": "Go contact",
             "open_github": "Open GitHub",
             "open_linkedin": "Open LinkedIn",
@@ -102,7 +101,6 @@
             "view_live_project": "Open live thing",
             "view_repository": "Open source code",
             "view_company_site": "Open website",
-            "technologies_used": "Tools used",
             "skills_marquee": "Main code tools",
             "opens_new_tab": "Open new tab",
             "theme_enabled_dark": "Dark active",

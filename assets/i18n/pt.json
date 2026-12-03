@@ -4,7 +4,6 @@
             "home": "Início",
             "projects": "Projetos",
             "experience": "Experiência",
-            "allwork": "Aplicações",
             "contact": "Contato"
         },
         "hero": {
@@ -17,7 +16,7 @@
         "projects_section": {
             "title": "Projetos recentes",
             "subtitle": "Novos projetos empolgantes estão sendo preparados. Fique ligado!",
-            "view_all": "Ver todas as aplicações"
+            "view_more": "Ver mais"
         },
         "experience_section": {
             "title": "Experiência",
@@ -90,7 +89,7 @@
             "language_to_spanish": "Mudar idioma para espanhol",
             "scroll_to_projects": "Ir para a seção de projetos",
             "download_cv": "Baixar CV em formato PDF",
-            "all_projects": "Ver todas as aplicações",
+            "more_projects": "Mostrar mais projetos",
             "contact_shortcut": "Ir para a seção de contato",
             "open_github": "Abrir perfil do GitHub em uma nova aba",
             "open_linkedin": "Abrir perfil do LinkedIn em uma nova aba",
@@ -102,7 +101,6 @@
             "view_live_project": "Abrir projeto ao vivo em uma nova aba",
             "view_repository": "Abrir código-fonte em uma nova aba",
             "view_company_site": "Abrir site em uma nova aba",
-            "technologies_used": "Tecnologias utilizadas",
             "skills_marquee": "Principais linguagens e tecnologias",
             "opens_new_tab": "Abre em uma nova aba",
             "theme_enabled_dark": "Tema escuro ativado",

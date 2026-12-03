@@ -4,7 +4,6 @@
             "home": "Cueva",
             "projects": "Inventos",
             "experience": "Batallas",
-            "allwork": "Cosas",
             "contact": "Grito"
         },
         "hero": {
@@ -17,7 +16,7 @@
         "projects_section": {
             "title": "Inventos recientes",
             "subtitle": "Yo preparar cosas nuevas. Tú mirar luego. No tocar fuego.",
-            "view_all": "Ver todas las cosas"
+            "view_more": "Ver más cosas"
         },
         "experience_section": {
             "title": "Batallas ganadas",
@@ -90,7 +89,7 @@
             "language_to_spanish": "Hablar español",
             "scroll_to_projects": "Bajar a inventos",
             "download_cv": "Bajar pergamino CV",
-            "all_projects": "Ver todas las cosas",
+            "more_projects": "Ver más cosas",
             "contact_shortcut": "Ir a gritar mensaje",
             "open_github": "Abrir cueva GitHub",
             "open_linkedin": "Abrir cueva LinkedIn",
@@ -102,7 +101,6 @@
             "view_live_project": "Abrir invento vivo",
             "view_repository": "Abrir código fuente",
             "view_company_site": "Abrir sitio de tribu",
-            "technologies_used": "Herramientas usadas",
             "skills_marquee": "Lenguajes y herramientas principales",
             "opens_new_tab": "Abre nueva cueva",
             "theme_enabled_dark": "Noche activada",
