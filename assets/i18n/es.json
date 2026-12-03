@@ -134,6 +134,20 @@
             "featured": true
         },
         {
+            "id": 9,
+            "title": "linkXlink",
+            "description": "PWA estilo Tinder para explorar perfiles de personas con tarjetas horizontales deslizables y enlace directo a WhatsApp.",
+            "image": "assets/img/apps/linkxlink.webp",
+            "tags": [
+                "Web",
+                "React",
+                "PWA"
+            ],
+            "githubUrl": "https://github.com/albertolicea00/linkXlink",
+            "liveUrl": "https://linkxlink.vercel.app",
+            "featured": true
+        },
+        {
             "id": 5,
             "title": "Ecosistema Mivio",
             "description": "El reproductor multimedia multiplataforma definitivo. Transmite desde Jellyfin, Plex o WebDAV, y reproduce archivos locales con carátulas y subtítulos automáticos.",
@@ -191,20 +205,6 @@
             "githubUrl": "https://github.com/albertolicea00/m3u8-detector",
             "liveUrl": "https://addons.mozilla.org/en-US/firefox/addon/m3u8-detector",
             "featured": false
-        },
-        {
-            "id": 9,
-            "title": "linkXlink",
-            "description": "PWA estilo Tinder para explorar perfiles de personas con tarjetas horizontales deslizables y enlace directo a WhatsApp.",
-            "image": "assets/img/apps/linkxlink.webp",
-            "tags": [
-                "Web",
-                "React",
-                "PWA"
-            ],
-            "githubUrl": "https://github.com/albertolicea00/linkXlink",
-            "liveUrl": "https://linkxlink.vercel.app",
-            "featured": true
         }
     ],
     "experience": [
