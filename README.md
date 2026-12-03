@@ -6,7 +6,7 @@
 [![Render](https://img.shields.io/badge/Render-0099E5?logo=render&logoColor=white)](https://render.com)
 [![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)](https://netlify.com)
 
-> **Note:** This is no longer the current version of my portfolio. The live site at https://albertolicea00.vercel.app/ is now the **retro** version (`portfolio-web-retro`), a raw, plain HTML page in 90s style. This modern version is kept as the previous one.
+> **Note:** This is no longer the current version of my portfolio. The live site at https://albertolicea00.vercel.app/ is now the **retro** version ([albertolicea00/portfolio-retro](https://github.com/albertolicea00/portfolio-retro)), a raw, plain HTML page in 90s style. This modern version is kept as the previous one at https://albertolicea00-v1.vercel.app/.
 >
 > **Why:** UX standards have converged so much that every website follows the same rules and looks the same. Around 2010 every page was unique (ugly, but unique), just like Winamp skins and media player themes. If everyone builds the same polished portfolio, an AI could generate mine too, so I went the other way.
 
