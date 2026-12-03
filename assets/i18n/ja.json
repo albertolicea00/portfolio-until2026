@@ -75,7 +75,8 @@
             "submit_btn_tooltip": "クリックしてメッセージを送信"
         },
         "footer": {
-            "rights": "💛 で作成 @albertolicea00"
+            "rights": "💛 で作成 @albertolicea00",
+            "current_version": "最新バージョンを見る"
         },
         "accessibility": {
             "skip_to_content": "メインコンテンツへ移動",

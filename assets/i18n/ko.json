@@ -75,7 +75,8 @@
             "submit_btn_tooltip": "클릭하여 메시지 보내기"
         },
         "footer": {
-            "rights": "💛 으로 만든 @albertolicea00"
+            "rights": "💛 으로 만든 @albertolicea00",
+            "current_version": "현재 버전 보기"
         },
         "accessibility": {
             "skip_to_content": "메인 콘텐츠로 건너뛰기",

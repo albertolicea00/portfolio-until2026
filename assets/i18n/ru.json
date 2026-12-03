@@ -75,7 +75,8 @@
             "submit_btn_tooltip": "Нажмите, чтобы отправить сообщение"
         },
         "footer": {
-            "rights": "Сделано с 💛 @albertolicea00"
+            "rights": "Сделано с 💛 @albertolicea00",
+            "current_version": "Смотреть текущую версию"
         },
         "accessibility": {
             "skip_to_content": "Перейти к основному содержимому",

@@ -1677,6 +1677,7 @@ function initScrollAnimations() {
             + '%cIf you are reading this, you probably know what DevTools is. 😏\n\n'
             + 'Made with 💛 by %c@albertolicea00%c with: HTML5 · CSS3 · JavaScript\n'
             + 'There is no framework hiding back here. Just code!\n\n'
+            + 'Current version (retro): 👉 https://albertolicea00.vercel.app/\n\n'
             + 'Want to see the code behind the scenes?\n'
             + '👉 https://github.com/albertolicea00/portfolio\n',
             h1Style,

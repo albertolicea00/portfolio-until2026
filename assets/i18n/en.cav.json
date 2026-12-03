@@ -75,7 +75,8 @@
             "submit_btn_tooltip": "You click. Me get word."
         },
         "footer": {
-            "rights": "Made with 💛 by strong human"
+            "rights": "Made with 💛 by strong human",
+            "current_version": "Me see new version"
         },
         "accessibility": {
             "skip_to_content": "Go main thing",

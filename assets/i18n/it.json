@@ -75,7 +75,8 @@
             "submit_btn_tooltip": "Clicca per inviare il tuo messaggio"
         },
         "footer": {
-            "rights": "Realizzato con 💛 @albertolicea00"
+            "rights": "Realizzato con 💛 @albertolicea00",
+            "current_version": "Vedi la versione attuale"
         },
         "accessibility": {
             "skip_to_content": "Vai al contenuto principale",
