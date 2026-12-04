@@ -6,11 +6,11 @@
 [![Render](https://img.shields.io/badge/Render-0099E5?logo=render&logoColor=white)](https://render.com)
 [![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)](https://netlify.com)
 
-> **Note:** This is no longer the current version of my portfolio. The live site at https://albertolicea00.vercel.app/ is now the **retro** version ([albertolicea00/portfolio-retro](https://github.com/albertolicea00/portfolio-retro)), a raw, plain HTML page in 90s style. This modern version is kept as the previous one at https://albertolicea00-v1.vercel.app/.
+> **Note:** This is no longer the current version of my portfolio. The live site at https://albertolicea00.vercel.app/ is now the **retro** version ([albertolicea00/portfolio-retro](https://github.com/albertolicea00/portfolio-retro)), a raw, plain HTML page in 90s style. This modern version is no longer deployed; see [How It Looked](#-how-it-looked) below.
 >
 > **Why:** UX standards have converged so much that every website follows the same rules and looks the same. Around 2010 every page was unique (ugly, but unique), just like Winamp skins and media player themes. If everyone builds the same polished portfolio, an AI could generate mine too, so I went the other way.
 
-> **Note:** The `redirect` branch (https://github.com/albertolicea00/portfolio/tree/redirect) holds a zero-config static redirect to the Target (Vercel) deployment site, for hosts where you don't want to manage env vars/functions.
+> **Note:** The `redirect` branch (https://github.com/albertolicea00/portfolio-until2026/tree/redirect) holds a zero-config static redirect to the Target (Vercel) deployment site, for hosts where you don't want to manage env vars/functions.
 
 Responsive portfolio built with plain **HTML**, **CSS**, and **JavaScript**. The site ships as a pure static frontend with no build step and loads its UI copy and dynamic sections from per-language JSON files in `assets/i18n/`.
 
@@ -45,7 +45,7 @@ Responsive portfolio built with plain **HTML**, **CSS**, and **JavaScript**. The
 
 ## ⚖️ Trade-offs (why there's no framework)
 
-> Tracked in [#6](https://github.com/albertolicea00/portfolio/issues/6).
+> Tracked in [#6](https://github.com/albertolicea00/portfolio-until2026/issues/6).
 
 This portfolio is deliberately **vanilla** — HTML/CSS/JS, no build step, no React/Vue/Svelte, no bundler. Reason: personal repo, built raw on purpose to showcase skills. No regrets, just not general advice. Costs:
 
@@ -59,7 +59,7 @@ This portfolio is deliberately **vanilla** — HTML/CSS/JS, no build step, no Re
 
 Fine for a small personal portfolio. For anything meant to grow — more pages, more contributors, content that needs to rank — use a framework with SSR/SSG from day one.
 
-**Update:** this was fully explored on the `astro-migration` branch (tracked in [#12](https://github.com/albertolicea00/portfolio/issues/12)) — a working end-to-end Astro rewrite that fixes every cost listed above. It works, and #12 was closed as not planned: staying vanilla for this portfolio. Keeping this issue open and pinned as the living record of that trade-off.
+**Update:** this was fully explored on the `astro-migration` branch (tracked in [#12](https://github.com/albertolicea00/portfolio-until2026/issues/12)) — a working end-to-end Astro rewrite that fixes every cost listed above. It works, and #12 was closed as not planned: staying vanilla for this portfolio. Keeping this issue open and pinned as the living record of that trade-off.
 
 ## 📁 Project Structure
 
