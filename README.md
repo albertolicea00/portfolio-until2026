@@ -10,6 +10,40 @@
 >
 > **Why:** UX standards have converged so much that every website follows the same rules and looks the same. Around 2010 every page was unique (ugly, but unique), just like Winamp skins and media player themes. If everyone builds the same polished portfolio, an AI could generate mine too, so I went the other way.
 
+## 📸 How It Looked
+
+This version before it was replaced by the retro one. The screenshots follow your GitHub theme (dark or light), just like the site did.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-black.webp">
+  <img src="screenshots/hero-light.webp" alt="Hero section" width="800">
+</picture>
+
+<details>
+<summary>Show all sections</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/projects-black.webp">
+  <img src="screenshots/projects-light.webp" alt="Recent Projects section" width="800">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/experience-black.webp">
+  <img src="screenshots/experience-light.webp" alt="Experience section" width="800">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/about-black.webp">
+  <img src="screenshots/about-light.webp" alt="About Me section" width="800">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/contact-black.webp">
+  <img src="screenshots/contact-light.webp" alt="Contact section" width="800">
+</picture>
+
+</details>
+
 > **Note:** The `redirect` branch (https://github.com/albertolicea00/portfolio-until2026/tree/redirect) holds a zero-config static redirect to the Target (Vercel) deployment site, for hosts where you don't want to manage env vars/functions.
 
 Responsive portfolio built with plain **HTML**, **CSS**, and **JavaScript**. The site ships as a pure static frontend with no build step and loads its UI copy and dynamic sections from per-language JSON files in `assets/i18n/`.
